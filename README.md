@@ -1,8 +1,8 @@
 # Eyelash extensions client management dashboard
 
 I offer eyelash services as a side business and have made this app to help manage appointments and client records with before and after photos.<br><br>
-This was a huge learning experience for me and I made some unforgivable security mistakes in the beginning; therefore I have hidden the original repo!<br><br>
-I will be removing some of the reqested information fields after learning cybersecurity concepts about private and personal information. While traditionally beauty forms have included lots of client information it is not strictly necessary and poses increased risk.
+This was a huge learning experience for me and I made some unforgivable security mistakes in the beginning; therefore I have hidden the original repo! <br><br>
+I have removed some of the input fields after learning cybersecurity concepts about private and personal information. While traditionally beauty forms have included lots of client information it is not strictly necessary and poses increased risk.
 
 ## Purpose of this project was to learn
 
@@ -18,15 +18,9 @@ I will be removing some of the reqested information fields after learning cybers
 **Client Appointments** - view, create, update, delete appointment records including historical records. \
 **Image uploads** - before and after images of each service per appointment.
 
-## TO DO
+## Video
 
-- Create image upload logic within update appointment functionality.
-- Style the app.
-- Remove form fields collecting unnecessary information.
-
-## Video (needs to be updated)
-
-**Video** https://www.youtube.com/watch?v=TUVhsts9-S8
+**Video** https://youtu.be/XLd-KN1VZVk
 
 ## Images
 

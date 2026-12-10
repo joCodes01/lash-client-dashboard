@@ -326,16 +326,10 @@ include 'src/handle_appointment.php';
                                     <option value="My Lash Store - Total Care">My Lash Store - Total Care</option>
                                     <option value="none">none</option>
                                 </select>
-                            </div>
-                         
-                       
-                        
+                            </div>                                                       
                         </div>
                         <div class="notes-container">
                             <h2>Notes</h2>
-
-
-
                                  <div>
                                     <label for="lotion1">Lift lotion 1</label>
                                     <select name="lotion1" id="lotion1">
@@ -393,14 +387,18 @@ include 'src/handle_appointment.php';
                         </div>
                         <!-- <div class="client-images-container"> -->
                             <div class="client-image-container">
-                                <img src=<?= !empty($approw['beforePhoto']) ? 'photos/' .  $approw['beforePhoto'] : "photos/placeholder.jpg"; ?> id="beforePhotoImage">
+                                <div class="blur-container">
+                                    <img src=<?= !empty($approw['beforePhoto']) ? 'photos/' .  $approw['beforePhoto'] : "photos/placeholder.jpg"; ?> id="beforePhotoImage" class="blur">
+                                </div>
                                 <div class="image-controls">
                                     <label for="beforePhoto">Before photo</label>
                                     <input type="file" name="beforePhoto" id="beforePhoto" accept=".png, .jpg, .jpeg, .gif" value="<?=$approw['beforePhoto']?>">
                                 </div>
                             </div>
-                            <div class="client-image-container">
-                                <img src= <?= !empty($approw['afterPhoto']) ? 'photos/' . $approw['afterPhoto'] : "photos/placeholder.jpg";  ?> id="afterPhotoImage">
+                            <div class="client-image-container blur-container">
+                                <div class="blur-container">
+                                    <img src= <?= !empty($approw['afterPhoto']) ? 'photos/' . $approw['afterPhoto'] : "photos/placeholder.jpg";  ?> id="afterPhotoImage" class="blur">
+                                </div>
                                 <div class="image-controls">
                                     <label for="afterPhoto">After photo</label>
                                     <input type="file" name="afterPhoto" id="afterPhoto" accept=".png, .jpg, .jpeg, .gif" value="<?=$approw['afterPhoto']?>">

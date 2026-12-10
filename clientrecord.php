@@ -102,21 +102,21 @@ include 'src/handle_appointment.php';
                                     </div>
                                     <div>
                                         <label for="allergies">Allergies</label>
-                                        <input type="text" name="allergies" id="allergies" value="<?= htmlspecialchars($row['allergies']) ?>">
+                                        <input type="text" name="allergies" id="allergies" value="<?= htmlspecialchars($row['allergies']) ? htmlspecialchars($row['allergies']) : "" ?>">
                                     </div>
                                     <div>
                                         <label for="medication">Medication</label>
-                                        <input type="text" name="medication" id="medication" value="<?= htmlspecialchars($row['medication']) ?>">
+                                        <input type="text" name="medication" id="medication" value="<?=htmlspecialchars($row['medication']) ? htmlspecialchars($row['medication']) : "" ?>">
                                     </div>
                                 </div>
                                 <div>
                                     <div>
                                         <label for="email">E-mail</label>
-                                        <input type="email" name="email" id="email" value="<?= htmlspecialchars($row['email']) ?>">
+                                        <input type="email" name="email" id="email" value="<?=htmlspecialchars($row['email']) ? htmlspecialchars($row['email']) : "" ?>">                              
                                     </div>
                                     <div>
                                         <label for="phoneNumber">Phone number</label>
-                                        <input type="text" name="phoneNumber" id="phoneNumber" value="<?= htmlspecialchars($row['phoneNumber']) ?>">
+                                        <input type="text" name="phoneNumber" id="phoneNumber" value="<?= htmlspecialchars($row['phoneNumber']) ? htmlspecialchars($row['phoneNumber']) : "" ?>">
                                     </div>
                                 </div>
                             
@@ -384,8 +384,6 @@ include 'src/handle_appointment.php';
                                                 </table>
                                             </div>
 
-
-
                                             <?php else: ?>
                                             <div class="app-container">
                                                 <table class="app-item-group-table">
@@ -459,11 +457,15 @@ include 'src/handle_appointment.php';
                                                 <div class="photos">
                                                     <div>
                                                         <h3>Before photo</h3>
-                                                        <img class="photo " src="photos/<?=$appointment['beforePhoto']?>">
+                                                        <div class="blur-container">
+                                                            <img class="photo blur" src="photos/<?=$appointment['beforePhoto']?>">
+                                                        </div>
                                                     </div>
                                                     <div>
                                                         <h3>After photo</h3>
-                                                        <img class="photo" src="photos/<?=$appointment['afterPhoto']?>">
+                                                        <div class="blur-container">
+                                                            <img class="photo blur" src="photos/<?=$appointment['afterPhoto']?>">
+                                                        </div>
                                                     </div>
                                                 </div>
                                         <?php endif; ?>
