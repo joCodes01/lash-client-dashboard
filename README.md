@@ -20,7 +20,7 @@ I have removed some of the input fields after learning cybersecurity concepts ab
 
 ## Video
 
-**Video** https://youtu.be/XLd-KN1VZVk
+https://youtu.be/XLd-KN1VZVk
 
 ## Images
 
